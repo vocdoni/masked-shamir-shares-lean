@@ -1,0 +1,16 @@
+name = "masked-shamir-shares"
+version = "0.1.0"
+defaultTargets = ["MaskedShamirShares"]
+
+[leanOptions]
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+weak.linter.style.header = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0-rc2"
+
+[[lean_lib]]
+name = "MaskedShamirShares"
